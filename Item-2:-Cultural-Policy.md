@@ -1,57 +1,23 @@
-# Company Name
-SkyScout Drone Solutions (SSDS)
-# Long-Term Vision Statement
-## Goals
-* The goal of the company is initially to develop software for unmanned aircraft systems (UAS). After the cultivation of skills and experience in our field, we will ultimately be manufacturing in-house UAS containing our software.
-* Another goal is to improve and advance both the hardware but primarily the software of modern-day mobile drones, improving their abilities to survey areas, recognize faces, map out real time terrain through various weather conditions. 
-## Origin of Idea
-The idea came from one of the founding members as he served 6 years in the Air Force right after high school. His years of experience in the Air Force as a Civil Engineer allowed him to create the software necessary for drones to be better equipped with modern technologies.
-## Purpose, Values, and Mission
-The purpose and values of the company are to make the world a better and safer place by creating software for drones that will be able to go into certain areas of the world and safely guide the user with real world data. Not every inch of the earth is properly scanned/surveyed so our company will use the advanced technology to allow us to have more data on the world we live in. What engages our passion is many things, one being for easier/cheaper surveillance of the world that we live in and to allow people to have open-source images. We also want to make sure that the open-source maps of the world will be applicable for everyone, so we will make our data usable from the web through various API’s. 
-### Questions
-* How can we change the world?
-* Is it applicable to everyone?
-* How do we envision the future?
-# External Opportunities
-## Government Funding
-Can be done through specifically the US Air Force as they are in need of better software/equipment for their fighter jets. It could even be possible to remotely control the aircrafts, having fewer pilots in the actual Fighter Jets. We could cooperate with Air Combat Command (ACC), one of the Major Commands in the US Air Force. Under ACC, they use drones for attack and reconnaissance. The two main drones that they use for attack are MQ-1 Predator and MQ-9 Reaper. The main drone for reconnaissance that they use is RQ-4 Global Hawk.
-### Link
-https://www.acc.af.mil/
-# Teams
-## Sir Jay Bilugan
-Sir Jay is a full-time student at California State University East Bay. He is majoring in Computer Science for his bachelor's degree. He served in the United States Air Force for six years as an Engineering Technician. Sir Jay is proficient in programming languages such as Java, Python, and C++. He is currently a member of Augmented Reality Today.
-## Ellmaer Ranjber
-Ellmaer Ranjber is a full-time student who is studying Computer Science at CSU East Bay. Ellmaer has been coding ever since High School as he was the president of the MESA Coding Club at his school. In the club students would meet several times a week to learn about new programming topics. Ellmaer has the most experience in Python but prefers to use C++ as it is more efficient for larger projects. 
-## Samir Taha
-Samir Taha is a full-time student who is studying Computer Science at CSU East Bay. Samir's interest in Computer Science is recent as he was majoring in Biomedical Engineering. Samir’s experience in CS is still limited but hopefully he can find a suitable field where he can grow and gain experiences.  
-## Diego Richard Ruiz Paredes
-Diego Richard Ruiz Paredes is a part-time student at CSU East Bay where he is working towards a Bachelor of Science in Computer Science. His interest in computer programming and computer science began at an early age, where he developed various game trainers for online games. Although not incredibly proficient, he is able to write in various programming languages such as C++, C, Python, Visual Basic, and Assembly. His work in mental health facilities, such as Fremont Behavioral Health, cultivated a higher awareness for ethical policies surrounding businesses and individuals.
-# Strategy
-## Objectives and Key Results (OKRs)
-* Objective 1: Improve drone flight stability
-  * KR 1: Reduce drone crashes by 20% through improved flight stabilization algorithms
-  * KR 2: Increase flight time by 10% through optimized power management
-  * KR 3: Improved flight control latency by 50% through hardware and software optimizations
-* Objective 2: Expand drone software capabilities
-  * KR 1: Launch new software feature that enables real-time 3D mapping
-  * KR 2: Integrate AI-powered object recognition and tracking for improved mission planning
-  * KR 3: Develop software for autonomous flight and obstacle avoidance
-* Objective 3: Expand market share
-  * KR 1: Increase sales by 25% through targeted marketing campaigns and partnerships
-  * KR 2: Expand into new markets such as agriculture and construction by securing at least 5 new clients in each industry
-  * KR 3: Achieve a 10% increase in website traffic through improved Search Engine Optimization (SEO) and content marketing
-## Case Study of Competitor
-NVIDIA
-* https://github.com/NVIDIA-AI-IOT/redtail/wiki/Skypad-TBS-Discovery-Setup 
-* NVIDIA is actually one of our close competitions in the market as they not only have started to develop drones and open-source software, but they also mass produce GPUs for computers all around the world which gives them an enormous amount of money to work with in terms of funding their ideas. 
-* Founded in April 1993, and generated approximately $26 Billion primarily from selling Graphical Processing Units to the public mainly targeting gamers and 3d graphic artists. 
-* What can we learn?
-  * Long term companies success relies not only on producing one product but branching out into other sectors and creating more items for the general public. 
-* What is it?
-  * It is an open-source software created by the Quick Start Hardware Platforms for Jetson. It is open-source software for the general public to use and create their own product.
-* How could we use it?
-  * Nvidia uses AI to help navigate drones to different locations and also different environments, the thing is that they don’t manufacture the actual drones themselves to disturbed to the public. Since their main source of income and success relies on GPU manufacturing, we most likely be seeing NVIDIA shift their focus to drone manufacturing. We could use their software since it is open source and uses an actuarial AI network. 
-* How to differentiate from other companies?
-  * Our company partners with both military and civilian and we also develop both the software and hardware for drones.
-# Slogan
-Empowering Aerial Intelligence
+# Core Values
+## Safety
+Safety is our top priority in SSDS as drones can pose risks to people and property if not operated correctly. The way we prioritize safety is by developing rigorous safety protocols and ensuring that all drone operators and software developers are well-trained in best practices. 
+## Innovation
+Here in SSDS, we seek to constantly improve and push the boundaries of what's possible with drone technology.
+## Customer Satisfaction
+We focus on our customers and their needs. We make sure that they are satisfied with the software we produce for them, and we work closely with them to deliver solutions to meet their specific needs.
+## Teamwork
+Here in SSDS, we work as a team. We emphasize collaboration and communication among our team members to develop innovative solutions and deliver outstanding service. There is no role too small for any of our employees. We highly encourage and support each other, not just a coworker, but a family.
+## Accountability
+In SSDS, we take responsibility for our actions and strive to maintain transparency and honesty in all its dealings with clients, partners, and stakeholders.
+## Continuous Improvement
+SSDS does not stay stagnant. We always seek to learn from past experiences and find ways to enhance its operations and services over time.
+# Motivations
+* In SSDS, we love exploration. Drones can be used to explore areas that are difficult for humans to access. This is the reason we are motivated to develop high-level drone technology for exploration purposes, such as mapping uncharted areas or inspecting hard-to-reach places. We are also motivated to help the military in their reconnaissance mission and to protect the military and its assets from enemies that are hidden from human eyes.
+* In SSDS, we fear the dangers and the risks of human lives without the help of drones. That is why in SSDS, we are motivated to improve safety in various industries. For example, drones can be used to inspect infrastructure such as bridges and power lines, reducing the need for workers to be put in potentially hazardous situations. Another example is the use of Unmanned Aerial Vehicles (UAVs) in the military which can protect the pilots from getting shot down.
+# Cultural Summary
+1. Safety
+2. Innovation
+3. Teamwork
+4. Transparency
+5. Customer-focused
+6. Excellence
