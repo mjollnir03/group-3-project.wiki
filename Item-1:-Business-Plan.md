@@ -29,4 +29,29 @@ Diego Richard Ruiz Paredes is a part-time student at CSU East Bay where he is wo
 # Strategy
 ## Objectives and Key Results (OKRs)
 * Objective 1: Improve drone flight stability
-* * KR 1: Reduce drone crashes by 20% through improved flight stabilization algorithms
+  * KR 1: Reduce drone crashes by 20% through improved flight stabilization algorithms
+  * KR 2: Increase flight time by 10% through optimized power management
+  * KR 3: Improved flight control latency by 50% through hardware and software optimizations
+* Objective 2: Expand drone software capabilities
+  * KR 1: Launch new software feature that enables real-time 3D mapping
+  * KR 2: Integrate AI-powered object recognition and tracking for improved mission planning
+  * KR 3: Develop software for autonomous flight and obstacle avoidance
+* Objective 3: Expand market share
+  * KR 1: Increase sales by 25% through targeted marketing campaigns and partnerships
+  * KR 2: Expand into new markets such as agriculture and construction by securing at least 5 new clients in each industry
+  * KR 3: Achieve a 10% increase in website traffic through improved Search Engine Optimization (SEO) and content marketing
+## Case Study of Competitor
+NVIDIA
+* https://github.com/NVIDIA-AI-IOT/redtail/wiki/Skypad-TBS-Discovery-Setup 
+* NVIDIA is actually one of our close competitions in the market as they not only have started to develop drones and open-source software, but they also mass produce GPUs for computers all around the world which gives them an enormous amount of money to work with in terms of funding their ideas. 
+* Founded in April 1993, and generated approximately $26 Billion primarily from selling Graphical Processing Units to the public mainly targeting gamers and 3d graphic artists. 
+* What can we learn?
+  * Long term companies success relies not only on producing one product but branching out into other sectors and creating more items for the general public. 
+* What is it?
+  * It is an open-source software created by the Quick Start Hardware Platforms for Jetson. It is open-source software for the general public to use and create their own product.
+* How could we use it?
+  * Nvidia uses AI to help navigate drones to different locations and also different environments, the thing is that they don’t manufacture the actual drones themselves to disturbed to the public. Since their main source of income and success relies on GPU manufacturing, we most likely be seeing NVIDIA shift their focus to drone manufacturing. We could use their software since it is open source and uses an actuarial AI network. 
+* How to differentiate from other companies?
+  * Our company partners with both military and civilian and we also develop both the software and hardware for drones.
+# Slogan
+Empowering Aerial Intelligence
