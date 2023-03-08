@@ -27,3 +27,6 @@ Samir Taha is a full-time student who is studying Computer Science at CSU East B
 ## Diego Richard Ruiz Paredes
 Diego Richard Ruiz Paredes is a part-time student at CSU East Bay where he is working towards a Bachelor of Science in Computer Science. His interest in computer programming and computer science began at an early age, where he developed various game trainers for online games. Although not incredibly proficient, he is able to write in various programming languages such as C++, C, Python, Visual Basic, and Assembly. His work in mental health facilities, such as Fremont Behavioral Health, cultivated a higher awareness for ethical policies surrounding businesses and individuals.
 # Strategy
+## Objectives and Key Results (OKRs)
+* Objective 1: Improve drone flight stability
+* * KR 1: Reduce drone crashes by 20% through improved flight stabilization algorithms
