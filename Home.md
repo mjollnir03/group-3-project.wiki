@@ -1,7 +1,4 @@
-Welcome to the group-3-project wiki!
-pic pic pic
+# Welcome to the Group 3 Project Wiki!
 
-
-asdfsad
-
-* https://github.com/mjollnir03/group-3-project/wiki/Item-1:-Business-Plan
+## Sky Scout Drone Solutions
+ 
