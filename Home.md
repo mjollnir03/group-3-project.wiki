@@ -2,4 +2,6 @@
 
 ## Sky Scout Drone Solutions
 
-https://github.com/mjollnir03/group-3-project/wiki/Item-1:-Business-Plan
+
+# [Item 1: Business Plan](https://github.com/mjollnir03/group-3-project/wiki/Item-1:-Business-Plan)
+
