@@ -21,6 +21,8 @@ Can be done through specifically the US Air Force as they are in need of better 
 ## Ellmaer Ranjber
 Ellmaer Ranjber is a full-time student who is studying Computer Science at CSU East Bay. Ellmaer has been coding ever since High School as he was the president of the MESA Coding Club at his school. In the club students would meet several times a week to learn about new programming topics. Ellmaer has the most experience in Python but prefers to use C++ as it is more efficient for larger projects. 
 ## Sir Jay Bilugan
+![IMG_1462](https://user-images.githubusercontent.com/124088692/231882007-94313613-7dbf-41ad-95ef-2f1bcccc9570.jpeg)
+
 Sir Jay is a full-time student at California State University East Bay. He is majoring in Computer Science for his bachelor's degree. He served in the United States Air Force for six years as an Engineering Technician. Sir Jay is proficient in programming languages such as Java, Python, and C++. He is currently a member of Augmented Reality Today.
 ## Samir Taha
 Samir Taha is a full-time student who is studying Computer Science at CSU East Bay. Samir's interest in Computer Science is recent as he was majoring in Biomedical Engineering. Samir’s experience in CS is still limited but hopefully he can find a suitable field where he can grow and gain experiences.  
