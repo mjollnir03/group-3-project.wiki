@@ -9,11 +9,14 @@ The use of our drones does raise concerns about infringement on privacy rights. 
 SSDS has a respect for everyone’s safety. We strive to limit the risk of accidents, collisions, or damage to private and public property by respecting governing bodies such as the FAA. SSDS will also create training, maintenance, and flight operations to be able to operate our drone products in a safe manner.
 # Board
 ## Bill Gates
+![Bill Gates](https://user-images.githubusercontent.com/124088692/231886471-7f429f5c-7090-4344-bf08-e4cbab6c74b6.jpg)
 * Famously known as the Co-Founder of Microsoft.
 * Chosen for their knowledge in the creation of a successful and ethically competent company.
 ## Motoaki Nishiwaki
+![Motoaki Nishiwaki](https://user-images.githubusercontent.com/124088692/231887053-d710dcdc-f3c6-4cf8-a17e-c003c9054ff1.png)
 * Having familiarized themselves with drones during the early 2000s, he’s been an active participant in the drone field. Organized many activities to help popularize the usage of drones in various institutions such as in corporations, local governments, and schools/universities across Japan. Major advisor in the DRONE Fund of Japan.
 * Chosen for the ability to see the ethical nature of drone usage in the many professional fields, especially in the ones that the DRONE FUND funds.
 ## Paige Collings
+![Paige Collings](https://user-images.githubusercontent.com/124088692/231887544-94ca8f4d-b5bf-4829-b5d1-780b87b5a9af.jpg)
 * Paige is the Senior Speech and Privacy Activist at Electronic Frontier Foundation, where she focuses on the fulfillment of civil liberties and corporate threats to speech and privacy online. 
 * Chosen for advocating ethical issues involving working with the military and other similar ethical issues.
