@@ -19,7 +19,10 @@ Can be done through specifically the US Air Force as they are in need of better 
 [US Air Force Air Combat Command](https://www.acc.af.mil/)
 # Teams
 ## Ellmaer Ranjber
+<img src="https://user-images.githubusercontent.com/98365394/231904951-76352296-a2f5-478c-9c87-2c7c6331429d.JPG" width="350" height="350">
+
 Ellmaer Ranjber is a full-time student who is studying Computer Science at CSU East Bay. Ellmaer has been coding ever since High School as he was the president of the MESA Coding Club at his school. In the club students would meet several times a week to learn about new programming topics. Ellmaer has the most experience in Python but prefers to use C++ as it is more efficient for larger projects. 
+
 ## Sir Jay Bilugan
 ![IMG_1462](https://user-images.githubusercontent.com/124088692/231882007-94313613-7dbf-41ad-95ef-2f1bcccc9570.jpeg)
 
