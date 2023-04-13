@@ -16,7 +16,7 @@ The purpose and values of the company are to make the world a better and safer p
 ## Government Funding
 Can be done through specifically the US Air Force as they are in need of better software/equipment for their fighter jets. It could even be possible to remotely control the aircrafts, having fewer pilots in the actual Fighter Jets. We could cooperate with Air Combat Command (ACC), one of the Major Commands in the US Air Force. Under ACC, they use drones for attack and reconnaissance. The two main drones that they use for attack are MQ-1 Predator and MQ-9 Reaper. The main drone for reconnaissance that they use is RQ-4 Global Hawk.
 ### Link
-https://www.acc.af.mil/
+[US Air Force Air Combat Command](https://www.acc.af.mil/)
 # Teams
 ## Ellmaer Ranjber
 Ellmaer Ranjber is a full-time student who is studying Computer Science at CSU East Bay. Ellmaer has been coding ever since High School as he was the president of the MESA Coding Club at his school. In the club students would meet several times a week to learn about new programming topics. Ellmaer has the most experience in Python but prefers to use C++ as it is more efficient for larger projects. 
@@ -42,7 +42,7 @@ Diego Richard Ruiz Paredes is a part-time student at CSU East Bay where he is wo
   * KR 3: Achieve a 10% increase in website traffic through improved Search Engine Optimization (SEO) and content marketing
 ## Case Study of Competitor
 NVIDIA
-* https://github.com/NVIDIA-AI-IOT/redtail/wiki/Skypad-TBS-Discovery-Setup 
+* [NVIDIA Wiki](https://github.com/NVIDIA-AI-IOT/redtail/wiki/Skypad-TBS-Discovery-Setup )
 * NVIDIA is actually one of our close competitions in the market as they not only have started to develop drones and open-source software, but they also mass produce GPUs for computers all around the world which gives them an enormous amount of money to work with in terms of funding their ideas. 
 * Founded in April 1993, and generated approximately $26 Billion primarily from selling Graphical Processing Units to the public mainly targeting gamers and 3d graphic artists. 
 * What can we learn?
