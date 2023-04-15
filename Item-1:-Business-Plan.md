@@ -32,7 +32,7 @@ Sir Jay is a full-time student at California State University East Bay. He is ma
 Samir Taha is a full-time student who is studying Computer Science at CSU East Bay. Samir's interest in Computer Science is recent as he was majoring in Biomedical Engineering. Samir’s experience in CS is still limited but hopefully he can find a suitable field where he can grow and gain experiences.  
 
 ## Diego Richard Ruiz Paredes
-![DiegoRuizHeadshot](https://user-images.githubusercontent.com/121262085/232256688-527e4a2e-631f-4fae-ab67-d8259266d9ee.jpg)
+![DiegoRuiz](https://user-images.githubusercontent.com/121262085/232256720-f498a601-a011-487e-acb9-02390cf05e0a.jpg)
 
 Diego Richard Ruiz Paredes is a part-time student at CSU East Bay where he is working towards a Bachelor of Science in Computer Science. His interest in computer programming and computer science began at an early age, where he developed various game trainers for online games. Although not incredibly proficient, he is able to write in various programming languages such as C++, C, Python, Visual Basic, and Assembly. His work in mental health facilities, such as Fremont Behavioral Health, cultivated a higher awareness for ethical policies surrounding businesses and individuals.
 # Strategy
