@@ -1,3 +1,5 @@
+
+
 # Company Name
 SkyScout Drone Solutions (SSDS)
 # Long-Term Vision Statement
@@ -29,6 +31,8 @@ Ellmaer Ranjber is a full-time student who is studying Computer Science at CSU E
 Sir Jay is a full-time student at California State University East Bay. He is majoring in Computer Science for his bachelor's degree. He served in the United States Air Force for six years as an Engineering Technician. Sir Jay is proficient in programming languages such as Java, Python, and C++. He is currently a member of Augmented Reality Today.
 
 ## Samir Taha
+![20230415_172423](https://user-images.githubusercontent.com/124101545/232291939-4d10b790-89f8-49cf-bc20-b6876ac5c380.jpg)
+
 Samir Taha is a full-time student who is studying Computer Science at CSU East Bay. Samir's interest in Computer Science is recent as he was majoring in Biomedical Engineering. Samir’s experience in CS is still limited but hopefully he can find a suitable field where he can grow and gain experiences.  
 
 ## Diego Richard Ruiz Paredes
