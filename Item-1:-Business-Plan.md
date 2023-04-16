@@ -23,7 +23,7 @@ Can be done through specifically the US Air Force as they are in need of better 
 ## Ellmaer Ranjber
 <img src="https://user-images.githubusercontent.com/98365394/231904951-76352296-a2f5-478c-9c87-2c7c6331429d.JPG" width="350" height="350">
 
-Ellmaer Ranjber is a full-time student who is studying Computer Science at CSU East Bay. Ellmaer has been coding ever since High School as he was the president of the MESA Coding Club at his school. In the club students would meet several times a week to learn about new programming topics. Ellmaer has the most experience in Python but prefers to use C++ as it is more efficient for larger projects. 
+Ellmaer Ranjber is a full-time student who is studying Computer Science at CSU East Bay. Ellmaer has been coding ever since High School and was president of the MESA club at his high school. In the club students would meet several times a week to learn about new programming topic/languages such as Python and Javascript. Ellmaer has the most experience in Python but prefers to use C++ as it is more efficient for larger projects and is currently learning MIPS Assembly. 
 
 ## Sir Jay Bilugan
 ![IMG_1462](https://user-images.githubusercontent.com/124088692/231882007-94313613-7dbf-41ad-95ef-2f1bcccc9570.jpeg)
@@ -31,7 +31,8 @@ Ellmaer Ranjber is a full-time student who is studying Computer Science at CSU E
 Sir Jay is a full-time student at California State University East Bay. He is majoring in Computer Science for his bachelor's degree. He served in the United States Air Force for six years as an Engineering Technician. Sir Jay is proficient in programming languages such as Java, Python, and C++. He is currently a member of Augmented Reality Today.
 
 ## Samir Taha
-![20230415_172423 651](https://user-images.githubusercontent.com/124101545/232292828-41f36059-c01a-480e-875d-8935a5bb3bc7.jpeg)
+<img src="https://user-images.githubusercontent.com/124101545/232292828-41f36059-c01a-480e-875d-8935a5bb3bc7.jpeg" width="350" >
+
 
 Samir Taha is a full-time student who is studying Computer Science at CSU East Bay. Samir's interest in Computer Science is recent as he was majoring in Biomedical Engineering. Samir’s experience in CS is still limited but hopefully he can find a suitable field where he can grow and gain experiences.  
 
